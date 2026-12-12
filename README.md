@@ -9,6 +9,7 @@ as qBittorrent, Transmission, KTorrent or Deluge.
 <p align="center">
   <a href="https://snapcraft.io/torrhunt"><img src="screenshots/badges/snap-store.png" alt="Get it from the Snap Store" height="56"></a>
   <a href="https://flathub.org/apps/com.ktechpit.torrhunt"><img src="screenshots/badges/flathub.png" alt="Get it on Flathub" height="56"></a>
+  <a href="https://github.com/keshavbhatt/torrhunt-packaging/releases/latest"><img src="screenshots/badges/appimage.png" alt="Download as an AppImage" height="56"></a>
 </p>
 
 <!-- screenshots:lead:begin -->
@@ -33,7 +34,18 @@ flatpak install flathub com.ktechpit.torrhunt
 
 On Arch Linux, from the AUR: `yay -S torrhunt`.
 
-Updates to the three may arrive some days apart. Windows has an older version, 2.1.0, on the
+Without any of these, download the AppImage, `torrhunt-<version>-x86_64.AppImage`, from the
+[latest release](https://github.com/keshavbhatt/torrhunt-packaging/releases/latest), then:
+
+```sh
+chmod +x torrhunt-*-x86_64.AppImage
+./torrhunt-*-x86_64.AppImage
+```
+
+It runs on distributions from 2022 on (x86_64). It does not update itself: download the new file
+when a release appears.
+
+Updates to the stores may arrive some days apart. Windows has an older version, 2.1.0, on the
 [releases page](https://github.com/keshavbhatt/torrhunt-packaging/releases).
 
 ## Features
