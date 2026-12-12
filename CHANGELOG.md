@@ -2,7 +2,7 @@
 
 What is new in each version of TorrHunt, newest first.
 
-## [3.0.0] - 2026-12-12
+## [3.0.0] - 2026-12-13
 
 TorrHunt, rebuilt: faster, lighter and clearer, in light and dark.
 
