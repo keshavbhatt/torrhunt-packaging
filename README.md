@@ -11,7 +11,11 @@ as qBittorrent, Transmission, KTorrent or Deluge.
   <a href="https://flathub.org/apps/com.ktechpit.torrhunt"><img src="screenshots/badges/flathub.png" alt="Get it on Flathub" height="56"></a>
 </p>
 
-![Results in one list, the most seeded first](screenshots/store/01-results.png)
+<!-- screenshots:lead:begin -->
+![Every result in one clear list](screenshots/store/01-results.png)
+
+<p align="center">Search results in one clear list, the most seeded first. Sort by size, seeders, leechers or age.</p>
+<!-- screenshots:lead:end -->
 
 ## Install
 
@@ -44,10 +48,15 @@ Updates to the three may arrive some days apart. Windows has an older version, 2
 - **Light and dark**, following your desktop, with larger text and controls when you want them.
 - **Keyboard shortcuts** for everything: press Ctrl+/ for the list.
 
+## Screenshots
+
+<!-- screenshots:begin -->
 | | |
 |---|---|
-| ![Tick several results and open them together](screenshots/store/02-several.png) | ![The most seeded torrents of the day](screenshots/store/03-browse.png) |
-| ![Suggestions while you type](screenshots/store/04-typing.png) | ![Saved torrents](screenshots/store/05-saved.png) |
+| ![Open several torrents at once](screenshots/store/02-several.png)<br>Tick several results and open them in your torrent client together, or copy their magnet links. | ![See what is most seeded](screenshots/store/03-browse.png)<br>The most seeded torrents of the day, the week and the month, and the latest ones. |
+| ![Suggestions while you type](screenshots/store/04-typing.png)<br>Search suggestions while you type, with your recent searches first. | ![Save torrents for later](screenshots/store/05-saved.png)<br>Saved torrents, kept with their size, site and seeders. |
+| ![Filter by kind, in light or dark](screenshots/store/06-light.png)<br>Filter the results by kind or by site. Light and dark follow your desktop. | |
+<!-- screenshots:end -->
 
 TorrHunt searches and hands over. It does not download or share anything itself, so you need a
 torrent client. Please download only what you are allowed to.
