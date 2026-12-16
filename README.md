@@ -1,6 +1,6 @@
 <p align="center"><img src="screenshots/banner.png" alt="TorrHunt: find a torrent, open it with a click"></p>
 
-# TorrHunt: torrent search for the Linux desktop
+# TorrHunt: torrent search for Linux and Windows
 
 TorrHunt finds torrents for you. Type what you are looking for and the results come as one clear
 list, the most seeded first. One click opens a torrent in the torrent client you already use, such
@@ -10,6 +10,7 @@ as qBittorrent, Transmission, KTorrent or Deluge.
   <a href="https://snapcraft.io/torrhunt"><img src="screenshots/badges/snap-store.png" alt="Get it from the Snap Store" height="56"></a>
   <a href="https://flathub.org/apps/com.ktechpit.torrhunt"><img src="screenshots/badges/flathub.png" alt="Get it on Flathub" height="56"></a>
   <a href="https://github.com/keshavbhatt/torrhunt-packaging/releases/latest"><img src="screenshots/badges/appimage.png" alt="Download as an AppImage" height="56"></a>
+  <a href="https://apps.microsoft.com/detail/9MW5H8PDPGVP?mode=direct"><img src="screenshots/badges/microsoft-store.png" alt="Get it from the Microsoft Store" height="56"></a>
 </p>
 
 <!-- screenshots:lead:begin -->
@@ -18,7 +19,7 @@ as qBittorrent, Transmission, KTorrent or Deluge.
 <p align="center">Search results in one clear list, the most seeded first. Sort by size, seeders, leechers or age.</p>
 <!-- screenshots:lead:end -->
 
-## Install
+## Install on Linux
 
 With [snap](https://snapcraft.io/docs/installing-snapd):
 
@@ -45,8 +46,13 @@ chmod +x torrhunt-*-x86_64.AppImage
 It runs on distributions from 2022 on (x86_64). It does not update itself: download the new file
 when a release appears.
 
-Updates to the stores may arrive some days apart. Windows has an older version, 2.1.0, on the
-[releases page](https://github.com/keshavbhatt/torrhunt-packaging/releases).
+Updates to the stores may arrive some days apart.
+
+## Install on Windows
+
+Get TorrHunt from the
+[Microsoft Store](https://apps.microsoft.com/detail/9MW5H8PDPGVP?mode=direct)
+(Windows 10 and 11, x64). The Store keeps it up to date.
 
 ## Features
 
